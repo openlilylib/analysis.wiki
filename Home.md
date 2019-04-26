@@ -1,0 +1,3 @@
+The `anaLYsis` openLilyLib package provides tools for engraving musical analysis, for example by graphically annotating scores. It can be considered as complementing the [`scholarLY`](https://github.com/openlilylib/scholarly) package that can be used to attach critical remarks to score elements and optionally provide visual highlighting of editorial decisions.
+
+Currently two modules are included: [[Frames]] and [[Arrows]], but a third one, [[Harmony]] is currently discussed.
