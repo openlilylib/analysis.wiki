@@ -12,7 +12,6 @@ Questions/suggestions:
     * The spacing of double functions will be configurable, also to accomodate differing font faces/weights
 * Row 3: 
     * The strikethrough should be made configurable
-    * Bracketed/parenthesized functions should be able to print a forward arrow indicating
     * functions not actually appearing (like intermediate dominants which aren't resolved or chords that can only be related to something that doesn't happen) can currently be visualized by square brackets or by (grey) coloring.
         * Should there be *other* forms of parenthesizing (e.g. curly braces `{}` or angled brackets `<>`?
         * Should it be possible to move such a "phantom" function to a (smaller?) subscript position?
@@ -26,6 +25,7 @@ Questions/suggestions:
 
 *General feature requests:*
 
+* Bracketed/parenthesized functions should be able to print a forward arrow indicating
 * Support for "Orgelpunkt" notation
     * as something below a horizontal/diagonal line below the function
     * as something continuing over more than one entry
