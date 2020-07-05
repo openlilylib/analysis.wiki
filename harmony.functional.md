@@ -23,12 +23,38 @@ Questions/suggestions:
     * Is it necessary to support more than one layer above/below the function?
     * If so, should there be something like a separating line?
 
-*General feature requests:*
+### General feature requests
 
-* Bracketed/parenthesized functions should be able to print a forward arrow indicating
-* Support for "Orgelpunkt" notation
-    * as something below a horizontal/diagonal line below the function
-    * as something continuing over more than one entry
-* Support for `4-3` resolutions
-    * as rhythmic events (difficult?)
-    * as something printed immediately
+#### Forward Arrows
+
+Bracketed/parenthesized functions should be able to print a forward arrow indicating intermediate functions. These arrows should either have a fixed length or be drawn to the consecutive function.
+
+#### Drones ("Orgelpunkt")
+
+```lilypond
+\function \with {
+  start-drone = \markup \circle Es
+}
+```
+
+This should start a spanner drawing a (styled?) line below the function and the given markup below. At intermediate and ending points arbitrary markup should also be possible, but usually one will only use the start.
+
+#### Annotations
+
+
+```lilypond
+\function \with {
+  annotate-below = \markup \bold \with-color #red "Es?"
+}
+```
+This should print a (short) line below the function and the markup below that. It should be configurable to draw either a centered horizontal or a diagonal line somewhat shifted right or left.
+
+#### Resolutions
+
+Step resolutione (`4 - 3`) should be possible with a proper hyphen printed centered between the numbers. I see three different approaches:
+
+* encode two functions and indicate (somehow) that there's this continuation between them
+* encode one function and indicate that (after a certain time) a resolution should be printed
+* encode one function and immediately print both numbers as part of the markup.
+
+1) and 2) *may* be interdependent if the function differs too.
