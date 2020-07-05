@@ -9,7 +9,7 @@ Questions/suggestions:
 
 * Row 1: 
     * Is it necessary to provide support for "triple" functions like "DDD" or "SSS"?
-    * The spacing of double functions will be configurable, also to accomodate differing font faces/weights
+    * ~~The spacing of double functions will be configurable, also to accomodate differing font faces/weights~~ (https://github.com/openlilylib/analysis/commit/287632cd73a164e4de99fb4804c54bf1a0ff8c1b)
 * Row 3: 
     * The strikethrough should be made configurable
     * functions not actually appearing (like intermediate dominants which aren't resolved or chords that can only be related to something that doesn't happen) can currently be visualized by square brackets or by (grey) coloring.
